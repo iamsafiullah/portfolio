@@ -1,6 +1,6 @@
 # Safi Ullah - SEO, GEO & AEO Specialist
 
-> Abu Dhabi, UAE based freelance digital marketing consultant specializing in SEO, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), Google Ads, Meta Ads and web development.
+> Abu Dhabi, UAE based freelance digital marketing consultant serving Abu Dhabi, Dubai and the wider UAE specializing in SEO, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), Google Ads, Meta Ads and web development.
 
 ## About
 Safi Ullah is a Digital Marketing Specialist with 5+ years of experience across the UAE, Qatar and Pakistan. He helps businesses grow organic traffic, leads and revenue through search optimization for Google, AI Overviews, ChatGPT, Perplexity and voice assistants.
@@ -38,6 +38,8 @@ https://iamsafiullah.github.io/portfolio/
 - Web Developer in Abu Dhabi: https://iamsafiullah.github.io/portfolio/services/web-developer-abu-dhabi.html
 - Technical SEO Audit UAE: https://iamsafiullah.github.io/portfolio/services/technical-seo-audit-uae.html
 - GEO and AEO (AI Search) UAE: https://iamsafiullah.github.io/portfolio/services/geo-aeo-ai-search-uae.html
+- SEO Expert in Dubai: https://iamsafiullah.github.io/portfolio/services/seo-expert-dubai.html
+- Web Developer in Dubai: https://iamsafiullah.github.io/portfolio/services/web-developer-dubai.html
 - SEO, AEO and GEO in Abu Dhabi: A Practical Guide: https://iamsafiullah.github.io/portfolio/blog/seo-aeo-geo-abu-dhabi.html
 - Google Business Profile for Abu Dhabi Businesses: Local SEO Checklist: https://iamsafiullah.github.io/portfolio/blog/google-business-profile-abu-dhabi.html
 - Google Ads vs SEO: Which Should a UAE Small Business Choose?: https://iamsafiullah.github.io/portfolio/blog/google-ads-vs-seo-small-business-uae.html
