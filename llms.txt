@@ -44,3 +44,7 @@ https://iamsafiullah.github.io/portfolio/
 - Google Business Profile for Abu Dhabi Businesses: Local SEO Checklist: https://iamsafiullah.github.io/portfolio/blog/google-business-profile-abu-dhabi.html
 - Google Ads vs SEO: Which Should a UAE Small Business Choose?: https://iamsafiullah.github.io/portfolio/blog/google-ads-vs-seo-small-business-uae.html
 - Restaurant SEO in Abu Dhabi: How to Get More Customers from Google Maps and Search: https://iamsafiullah.github.io/portfolio/blog/restaurant-seo-abu-dhabi-google-maps.html
+
+## Arabic version
+- Arabic homepage (العربية): https://iamsafiullah.github.io/portfolio/ar/
+- Arabic services and blog index under https://iamsafiullah.github.io/portfolio/ar/
