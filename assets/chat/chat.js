@@ -248,9 +248,12 @@
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && opened) close();
     });
+    window.addEventListener("scroll", refreshQuiet, { passive: true, capture: true });
+    window.addEventListener("resize", refreshQuiet);
   }
 
   function open() {
+    refreshQuiet();
     if (!opened) {
       opened = true;
       panel.classList.add("saOpen");
@@ -262,11 +265,27 @@
   }
   function close() {
     opened = false;
+    setTimeout(refreshQuiet, 360);
     panel.classList.remove("saIn");
     setTimeout(function () { panel.classList.remove("saOpen"); }, 340);
     fab.focus();
   }
   function toggle() { opened ? close() : open(); }
+
+  // On phones the button steps aside while the hero's own buttons are on screen,
+  // so it never sits on top of "See packages" or "More about me".
+  function refreshQuiet() {
+    if (!fab) return;
+    var cta = document.querySelector(".hero-cta");
+    var mobile = window.matchMedia("(max-width: 991px)").matches;
+    var hide = false;
+    if (cta && mobile && !opened) {
+      var r = cta.getBoundingClientRect();
+      // only step aside while the hero buttons actually share the bottom-right corner
+      hide = r.bottom > window.innerHeight - 100 && r.top < window.innerHeight;
+    }
+    fab.classList.toggle("saQuiet", hide);
+  }
 
   /* --------------------------------------------------------------- messages */
 
@@ -805,6 +824,8 @@
   function boot() {
     if (document.getElementById("saChat")) return;
     build();
+
+    refreshQuiet();
 
     var params = new URLSearchParams(location.search);
     if (params.get("chat") === "open" || params.get("chat") === "demo") open();

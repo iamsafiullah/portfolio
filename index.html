@@ -459,7 +459,21 @@ body::after{width:360px;height:360px;background:#7c3aed;bottom:-100px;right:-100
   }
 }
 </script>
-<link rel="stylesheet" href="assets/chat/chat.css?v=3">
+<link rel="stylesheet" href="assets/chat/chat.css?v=4">
+<style>
+/* mobile hero: keep the CTAs tidy and clear of the chat button */
+@media (max-width: 991px){
+  .home .details{padding-bottom:104px}
+  .hero-cta{display:grid!important;grid-template-columns:1fr;gap:10px!important;margin-top:4px}
+  .hero-cta .btn{width:100%;margin:0!important;padding:0 16px!important;min-height:50px;display:flex;align-items:center;justify-content:center;font-size:13px;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+  .hero-cta .btn i{display:none}
+  .hero-cta .btn:before{display:none}
+}
+@media (min-width:561px) and (max-width:991px){
+  .hero-cta{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important;margin-top:4px}
+  .hero-cta .btn:first-child,.hero-cta .btn:last-child{grid-column:1/-1}
+}
+</style>
 </head>
 <body>
 
@@ -505,7 +519,7 @@ body::after{width:360px;height:360px;background:#7c3aed;bottom:-100px;right:-100
       <h1><span>SEO &amp; Web</span> Development Abu Dhabi</h1>
       <p class="role">SEO, GEO &amp; AEO Specialist &middot; Digital Marketing &middot; Web Developer &middot; UAE</p>
       <p class="lead os">I help your business show up on Google and ChatGPT, so customers call you. SEO and website development for UAE businesses, backed by 5+ years of experience.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <div class="hero-cta" style="display:flex;flex-wrap:wrap;gap:12px">
         <a href="https://wa.me/971562221544?text=Hi%20Safi%2C%20I%20found%20your%20portfolio%20and%20need%20help%20with%20SEO." target="_blank" rel="noopener" class="btn" style="background:#25D366">chat on whatsapp <i class="fa-brands fa-whatsapp"></i></a>
         <a href="#packages" class="btn">see packages <i class="fa fa-tags"></i></a>
         <a href="tools/lighthouse-report/" class="btn sm" style="align-self:center">Free SEO Check <i class="fa fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
@@ -1142,6 +1156,6 @@ body::after{width:360px;height:360px;background:#7c3aed;bottom:-100px;right:-100
 
 })();
 </script>
-<script src="assets/chat/chat.js?v=3" defer></script>
+<script src="assets/chat/chat.js?v=4" defer></script>
 </body>
 </html>
