@@ -1,0 +1,333 @@
+/* Safi Ullah portfolio — 2026 restyle
+   Design language taken from safiullahportfolio.github.io:
+   near-black ground (#0a0a0c), boxed panels (#141418) and cards (#191920),
+   one vivid accent (#FF014F), Lato, uppercase 700/900 headings, letterspaced
+   small caps, square corners, hairline borders, no gradients.
+   This file only overrides the visual layer; every page keeps its markup and content. */
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+
+:root{
+  --accent:#FF014F;
+  --accent-d:#c4003c;
+  --bg:#0a0a0c;
+  --card:#191920;
+  --box:#141418;
+  --line:rgba(255,255,255,.09);
+  --txt:#cfcfd4;
+  --mut:#8b8b95;
+  --f:'Lato',Helvetica,Arial,sans-serif;
+}
+
+/* ---------------------------------------------------------------- ground */
+
+html,body{
+  background:var(--bg);
+  color:var(--txt);
+  font-family:var(--f);
+  font-size:15px;
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+body,.page,.home{background:var(--bg)!important}
+.page{background:var(--bg)}
+.page .main{background:var(--bg);padding-top:104px!important}
+
+h1,h2,h3,h4,h5,h6,.ctitle,.title-wrap h2{
+  font-family:var(--f);
+  font-weight:900;
+  color:#fff;
+  letter-spacing:.01em;
+  line-height:1.12;
+}
+p,.os,.lead,li,span,a,div{font-family:var(--f)}
+.os{font-weight:400}
+
+a{color:inherit}
+a:hover{color:var(--accent)}
+
+/* --------------------------------------------------------------- section */
+
+.title-wrap{padding:0 0 26px}
+.title-wrap h2{
+  text-transform:uppercase;
+  font-size:clamp(26px,3.2vw,42px);
+  letter-spacing:.03em;
+}
+.title-wrap h2:after{
+  content:"";
+  display:block;
+  width:46px;
+  height:3px;
+  margin-top:14px;
+  background:var(--accent);
+}
+.title-bg{display:none!important}
+.sep{border-color:var(--line)!important;background:var(--line)!important;height:1px;opacity:1}
+
+.ctitle{
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  font-size:12px!important;
+  font-weight:700!important;
+  color:var(--mut)!important;
+  padding-bottom:16px!important;
+}
+.ctitle:before{content:"";display:inline-block;width:8px;height:8px;background:var(--accent);margin-right:10px;vertical-align:1px}
+
+/* ----------------------------------------------------------------- buttons */
+
+.btn,.btn.sm{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  height:44px;
+  padding:0 24px!important;
+  border:1px solid var(--accent)!important;
+  border-radius:0!important;
+  background:var(--accent)!important;
+  color:#fff!important;
+  font:700 12px/1 var(--f)!important;
+  letter-spacing:.14em!important;
+  text-transform:uppercase;
+  white-space:nowrap;
+  overflow:hidden;
+  transition:background .25s ease,border-color .25s ease,color .25s ease;
+}
+.btn.sm{height:40px;font-size:11px!important;padding:0 18px!important}
+.btn:before{display:none!important}
+.btn:hover{background:var(--accent-d)!important;border-color:var(--accent-d)!important;color:#fff!important}
+.btn i{position:static!important;width:auto!important;height:auto!important;font-size:13px!important;line-height:1;background:none!important;border:0!important;transform:none!important}
+.btn i:after,.btn i:before{display:none!important}
+
+/* -------------------------------------------------------------- cards/boxes */
+
+.case,.quote,.pack,.card{
+  border-radius:0!important;
+  border:1px solid var(--line)!important;
+  background:var(--card)!important;
+  box-shadow:none!important;
+  padding:26px!important;
+  transition:border-color .25s ease,transform .25s ease;
+}
+.case:hover{border-color:rgba(255,1,79,.55)!important}
+.case h3,.case h5{text-transform:uppercase;letter-spacing:.04em;font-weight:900}
+.case .role{color:var(--accent)!important;font-size:11px!important;letter-spacing:.18em;text-transform:uppercase;font-weight:700!important}
+
+.grid figure,.grid img,.case img,.blog-grid img,.bcard img{border-radius:0!important}
+.grid figure{border:1px solid var(--line);background:var(--box)}
+
+/* packages: stacked-paper edge + big accent price, as on the reference site */
+#packages .case{position:relative}
+#packages .case:before,#packages .case:after{
+  content:"";
+  position:absolute;
+  height:9px;
+  border:1px solid var(--line);
+  border-bottom:0;
+  background:var(--card);
+  left:12px;right:12px;top:-9px;
+  pointer-events:none;
+}
+#packages .case:after{left:24px;right:24px;top:-18px;opacity:.55}
+#packages .case p[style*="font-size:28px"]{
+  font-family:var(--f)!important;
+  font-size:38px!important;
+  font-weight:900!important;
+  letter-spacing:-.01em;
+}
+.pts li{color:var(--txt)}
+.pts li:before{color:var(--accent)!important}
+
+/* ------------------------------------------------------------------- stats */
+
+.stat{border:1px solid var(--line);background:var(--box);border-radius:0!important}
+.stat h3{font-weight:900;color:#fff}
+.stat p,.stat .os{color:var(--mut);letter-spacing:.12em;text-transform:uppercase;font-size:11px!important;font-weight:700}
+
+/* ---------------------------------------------------------------- timeline */
+
+.resume>li{padding-left:0}
+.resume .time{
+  background:transparent!important;
+  border:1px solid var(--line);
+  border-radius:0!important;
+  color:var(--accent)!important;
+  letter-spacing:.12em;
+  font-weight:700!important;
+}
+.resume h5{text-transform:uppercase;letter-spacing:.03em;font-weight:900}
+.resume .place{color:var(--mut)!important;font-weight:400!important}
+.resume .icon{background:var(--box)!important;border:1px solid var(--line);border-radius:0!important;color:var(--accent)!important}
+
+/* -------------------------------------------------------------------- tags */
+
+.tags span,.tagbox .tags span{
+  border:1px solid var(--line)!important;
+  background:transparent!important;
+  border-radius:0!important;
+  color:var(--txt)!important;
+  font-size:11px!important;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  padding:6px 11px!important;
+}
+.tagbox h5{color:var(--accent)!important;letter-spacing:.14em;text-transform:uppercase;font-size:11px!important;font-weight:700!important}
+
+/* ------------------------------------------------------------------- forms */
+
+.cform input,.cform textarea{
+  border-radius:0!important;
+  border:1px solid var(--line)!important;
+  background:var(--box)!important;
+  color:#fff!important;
+  font-family:var(--f)!important;
+  padding:13px 16px!important;
+  letter-spacing:.04em;
+}
+.cform input:focus,.cform textarea:focus{border-color:var(--accent)!important}
+.cform ::placeholder{color:var(--mut)!important;letter-spacing:.12em;font-size:12px!important}
+
+/* -------------------------------------------------------------- blog cards */
+
+.blog-grid .bcard{
+  border-radius:0!important;
+  border:1px solid var(--line)!important;
+  background:var(--card)!important;
+}
+.blog-grid .bcard:hover{border-color:rgba(255,1,79,.55)!important;transform:translateY(-3px)}
+.blog-grid .cat{color:var(--accent)!important;letter-spacing:.16em;font-weight:700}
+.blog-grid h3{text-transform:none;font-weight:900;letter-spacing:0}
+.blog-grid .read{color:var(--accent)!important;letter-spacing:.1em;text-transform:uppercase;font-size:11px;font-weight:700}
+
+/* -------------------------------------------------------------------- hero */
+
+.home .block{display:none!important}
+.home .photo{
+  left:24px!important;
+  top:24px!important;
+  width:calc(33.3333vw - 48px)!important;
+  height:calc(100vh - 48px)!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  border:1px solid var(--line);
+  animation:none!important;
+  background-color:var(--box);
+}
+.home .details{padding:0 90px 0 40px!important}
+.home h6,.home .os.up{
+  color:var(--mut)!important;
+  letter-spacing:.3em!important;
+  text-transform:uppercase;
+  font-size:12px!important;
+  font-weight:700!important;
+}
+.home h1{
+  font-size:clamp(30px,3.6vw,54px)!important;
+  line-height:1.08!important;
+  font-weight:900!important;
+  text-transform:uppercase;
+  letter-spacing:.02em;
+  padding-left:0!important;
+  margin:14px 0 12px!important;
+}
+.home h1:before{display:none!important}
+.home h1 span{color:#fff!important}
+.home .role{
+  color:var(--accent)!important;
+  font-size:12px!important;
+  letter-spacing:.2em!important;
+  text-transform:uppercase;
+  font-weight:700!important;
+  padding-left:0!important;
+  line-height:1.9!important;
+}
+.home .lead{color:var(--txt)!important;font-weight:300;font-size:16px!important;line-height:1.85!important}
+.home .details>div>div[style*="flex-wrap"]{gap:12px!important}
+
+/* --------------------------------------------------------------- nav / chrome */
+
+.brandfix{
+  background:transparent!important;
+  backdrop-filter:none!important;
+  padding:0!important;
+  border-radius:0!important;
+  letter-spacing:.06em;
+  font-weight:900!important;
+  text-transform:uppercase;
+  font-size:15px!important;
+}
+.brandfix img{border-radius:0!important}
+.langsw{
+  border:1px solid var(--line)!important;
+  background:transparent!important;
+  border-radius:0!important;
+  color:var(--txt)!important;
+  letter-spacing:.1em;
+  font-size:12px!important;
+}
+.icon-box,.icon-box.active,.icon-box:hover{
+  background:transparent!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  border:0!important;
+}
+.icon-box.active i{text-shadow:none!important}
+.icon-box i{color:var(--txt)}
+.icon-box.active i,.icon-box:hover i{color:var(--accent)}
+.icon-box .nav-label{border-radius:0!important;background:var(--accent)!important;letter-spacing:.14em;font-size:11px!important;font-weight:700}
+#mmenu{background:#0f0f12!important}
+#mmenu a{text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+#burger{background:var(--box)!important;border:1px solid var(--line);border-radius:0!important}
+#preloader{background:#08080a!important}
+#preloader .line{background:var(--accent)!important}
+
+/* ------------------------------------------------------------ misc details */
+
+.cspan{background:var(--box);border:1px solid var(--line);border-radius:0!important;padding:16px 18px;margin-bottom:12px}
+.cspan i{color:var(--accent)!important}
+.cspan span{color:var(--mut)!important;letter-spacing:.14em;text-transform:uppercase;font-size:11px!important;font-weight:700}
+.social a{background:var(--box)!important;border:1px solid var(--line);border-radius:0!important;color:var(--txt)!important}
+.social a:hover{background:var(--accent)!important;border-color:var(--accent);color:#fff!important}
+.metrics .m{background:var(--box)!important;border:1px solid var(--line);border-radius:0!important}
+.metrics .m b{color:#fff;font-weight:900}
+.metrics .m small{color:var(--mut);letter-spacing:.12em;text-transform:uppercase;font-size:10px}
+details[style*="background"]{background:var(--card)!important;border:1px solid var(--line);border-radius:0!important}
+details summary{color:#fff!important;letter-spacing:.02em}
+#lb .box{background:var(--card);border:1px solid var(--line);border-radius:0!important}
+#lb h3{text-transform:uppercase;letter-spacing:.04em}
+.tagbox,.about-list .t{color:var(--mut)}
+.about-list .v{color:#fff;font-weight:700}
+.c100:before{border-color:var(--line)!important}
+.c100 .bar,.c100 .fill{background:var(--accent)!important}
+.skills h6{letter-spacing:.14em;text-transform:uppercase;font-size:11px!important;color:var(--mut);font-weight:700}
+
+/* --------------------------------------------- inner pages (blog, services) */
+
+.post,.article,.blog-post,.entry,.container>.row>.col-12>h2{color:var(--txt)}
+article h1,article h2,article h3,.post h1,.post h2,.post h3{color:#fff;text-transform:none;font-weight:900}
+article a,.post a{color:var(--accent)}
+blockquote{border-left:3px solid var(--accent)!important;background:var(--box)!important;padding:18px 22px!important;border-radius:0!important}
+table{border-color:var(--line)!important}
+th{background:var(--box)!important;color:#fff!important;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+td,th{border-color:var(--line)!important}
+code,pre{background:var(--box)!important;border:1px solid var(--line);border-radius:0!important;color:#fff}
+
+/* ------------------------------------------------------------------ mobile */
+
+@media (max-width:991px){
+  .home .photo{display:none!important}
+  .home .details{padding:84px 22px 40px!important}
+  .home h1{font-size:32px!important;line-height:1.1!important}
+  .home .role{font-size:11px!important;letter-spacing:.14em!important}
+  .home .lead{font-size:15px!important}
+  .mob-photo{box-shadow:none!important;border-radius:0!important;border:1px solid var(--line)!important;width:100%!important;height:300px!important;margin:0 0 24px!important;object-fit:cover}
+  .page .main{padding-top:86px!important}
+  .home .details>div>div[style*="flex-wrap"]{display:grid!important;grid-template-columns:1fr;gap:10px!important}
+  .home .details>div>div[style*="flex-wrap"] .btn{width:100%}
+  .case,.quote{padding:20px!important}
+  .title-wrap h2{font-size:26px}
+  #packages .case:before,#packages .case:after{display:none}
+}
