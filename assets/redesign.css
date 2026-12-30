@@ -339,3 +339,17 @@ code,pre{background:var(--box)!important;border:1px solid var(--line);border-rad
 .pcard2,.pmeta,.phero,.pstats div,.pgal img,.soc a,.btn{border-radius:0!important}
 .btn{font-family:'Lato',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;font-weight:900;font-size:12.5px}
 .pstats b{font-weight:900}
+
+/* work / case-study pages */
+.shot{margin:26px 0}
+.shot img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.shot figcaption{margin-top:10px;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--mut)}
+.shot.mob{max-width:390px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.facts div{border:1px solid var(--line);background:var(--card);padding:18px}
+.facts b{display:block;font-weight:900;font-size:26px;color:var(--accent);line-height:1}
+.facts span{font-size:12px;color:var(--mut);display:block;margin-top:8px;text-transform:uppercase;letter-spacing:.08em}
+@media(max-width:700px){.facts{grid-template-columns:1fr}}
+
+/* CTA buttons on content pages, same square uppercase treatment */
+.cta{font-family:var(--f)!important;text-transform:uppercase;letter-spacing:.1em;font-weight:900;font-size:12.5px;border-radius:0!important}
