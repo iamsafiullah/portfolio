@@ -331,3 +331,12 @@ code,pre{background:var(--box)!important;border:1px solid var(--line);border-rad
   .title-wrap h2{font-size:26px}
   #packages .case:before,#packages .case:after{display:none}
 }
+
+/* case-study / preview pages keep their own inline styles; align them to the same language */
+.ptitle,.pcard2 h4,.pdetail h2,.pdetail h3,.pmeta b,.psub{font-family:'Lato',Helvetica,Arial,sans-serif!important}
+.ptitle{text-transform:uppercase;font-weight:900;letter-spacing:-.01em;color:#fff}
+.pdetail h2,.pdetail h3,.pcard2 h4{text-transform:uppercase;font-weight:900;letter-spacing:.02em}
+.pcard2,.pmeta,.phero,.pstats div,.pgal img,.soc a,.btn,.wa{border-radius:0!important}
+.btn{font-family:'Lato',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;font-weight:900;font-size:12.5px}
+.pstats b{font-weight:900}
+.wa{background:var(--acc)!important;box-shadow:none!important}
