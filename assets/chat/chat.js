@@ -263,7 +263,7 @@
   function close() {
     opened = false;
     panel.classList.remove("saIn");
-    setTimeout(function () { panel.classList.remove("saOpen"); }, 200);
+    setTimeout(function () { panel.classList.remove("saOpen"); }, 340);
     fab.focus();
   }
   function toggle() { opened ? close() : open(); }
@@ -301,6 +301,7 @@
     scrollDown();
   }
   function typing() {
+    panel.classList.add("saBusy");
     var row = el("div", "saRow");
     var b = el("div", "saBubble", '<span class="saTyping"><i></i><i></i><i></i></span>');
     row.appendChild(b);
@@ -319,6 +320,7 @@
           var wait = p.wait != null ? p.wait : Math.min(1100, 320 + String(p.t || "").length * 9);
           setTimeout(function () {
             t.remove();
+            panel.classList.remove("saBusy");
             var b = addRow("bot", p.t || "");
             if (p.actions) {
               var wrap = el("div", "saActions");
