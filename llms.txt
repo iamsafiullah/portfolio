@@ -2,6 +2,8 @@
 
 > SEO, GEO and AEO specialist and web developer in Abu Dhabi, UAE.
 
-This site has moved. Canonical content: https://safiullahportfolio.github.io/
-Blog: https://safiullahportfolio.github.io/blog/
-Services: https://safiullahportfolio.github.io/services
+This address is retired. Everything lives on the services site:
+Canonical: https://iamsafiullah.github.io/
+Blog: https://iamsafiullah.github.io/blog/
+Services: https://iamsafiullah.github.io/services
+Contact: https://iamsafiullah.github.io/contact

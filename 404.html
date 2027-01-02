@@ -7,8 +7,9 @@
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://iamsafiullah.github.io/">
 <script>
-var p=location.pathname.replace(/^\/portfolio\/?/,'');
-location.replace('https://iamsafiullah.github.io/'+p+location.search+location.hash);
+var p = location.pathname.replace(/^\/portfolio\/?/, '');
+p = p.replace(/index\.html$/, '').replace(/\.html$/, '').replace(/\/+$/, '');
+location.replace('https://iamsafiullah.github.io/' + p + location.search + location.hash);
 </script>
 <style>html,body{margin:0;height:100%;background:#0b0b0f;color:#e7e7ee;font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:grid;place-items:center;text-align:center;padding:24px}a{color:#ff2d6f}</style>
 </head>
