@@ -1,50 +1,7 @@
-# Safi Ullah - SEO, GEO & AEO Specialist
+# Safi Ullah
 
-> Abu Dhabi, UAE based freelance digital marketing consultant serving Abu Dhabi, Dubai and the wider UAE specializing in SEO, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), Google Ads, Meta Ads and web development.
+> SEO, GEO and AEO specialist and web developer in Abu Dhabi, UAE.
 
-## About
-Safi Ullah is a Digital Marketing Specialist with 5+ years of experience across the UAE, Qatar and Pakistan. He helps businesses grow organic traffic, leads and revenue through search optimization for Google, AI Overviews, ChatGPT, Perplexity and voice assistants.
-
-## Services
-- SEO (On-page, Technical, Off-page, Local SEO)
-- GEO - Generative Engine Optimization for AI search engines
-- AEO - Answer Engine Optimization for featured snippets and voice
-- Google Ads & Meta Ads management
-- Web Development (WordPress, Shopify, custom)
-- Technical SEO audits and Core Web Vitals optimization
-- Schema markup and structured data
-- Analytics (GA4, GTM, Looker Studio)
-
-## Location
-Abu Dhabi, United Arab Emirates (service area: UAE, Qatar, Pakistan)
-
-## Contact
-- Email: safiorakzai007@gmail.com
-- Phone: +971 56 222 1544
-- LinkedIn: https://linkedin.com/in/safi-ullah-wpdeveloper
-- WhatsApp: https://wa.me/971562221544
-
-## Key Results
-- 437 clicks, 37.7K impressions for Tasreea Business Center
-- 40% organic traffic growth in first month for 247 Uniforms
-- 50% CPA reduction for Holly Holistic
-- 5+ years of experience in SEO and digital marketing
-
-## Portfolio
-https://iamsafiullah.github.io/portfolio/
-## Pages
-- SEO Services in Abu Dhabi: https://iamsafiullah.github.io/portfolio/services/seo-abu-dhabi.html
-- Google Ads Management UAE: https://iamsafiullah.github.io/portfolio/services/google-ads-uae.html
-- Web Developer in Abu Dhabi: https://iamsafiullah.github.io/portfolio/services/web-developer-abu-dhabi.html
-- Technical SEO Audit UAE: https://iamsafiullah.github.io/portfolio/services/technical-seo-audit-uae.html
-- GEO and AEO (AI Search) UAE: https://iamsafiullah.github.io/portfolio/services/geo-aeo-ai-search-uae.html
-- SEO Expert in Dubai: https://iamsafiullah.github.io/portfolio/services/seo-expert-dubai.html
-- Web Developer in Dubai: https://iamsafiullah.github.io/portfolio/services/web-developer-dubai.html
-- SEO, AEO and GEO in Abu Dhabi: A Practical Guide: https://iamsafiullah.github.io/portfolio/blog/seo-aeo-geo-abu-dhabi.html
-- Google Business Profile for Abu Dhabi Businesses: Local SEO Checklist: https://iamsafiullah.github.io/portfolio/blog/google-business-profile-abu-dhabi.html
-- Google Ads vs SEO: Which Should a UAE Small Business Choose?: https://iamsafiullah.github.io/portfolio/blog/google-ads-vs-seo-small-business-uae.html
-- Restaurant SEO in Abu Dhabi: How to Get More Customers from Google Maps and Search: https://iamsafiullah.github.io/portfolio/blog/restaurant-seo-abu-dhabi-google-maps.html
-
-## Arabic version
-- Arabic homepage (العربية): https://iamsafiullah.github.io/portfolio/ar/
-- Arabic services and blog index under https://iamsafiullah.github.io/portfolio/ar/
+This site has moved. Canonical content: https://safiullahportfolio.github.io/
+Blog: https://safiullahportfolio.github.io/blog/
+Services: https://safiullahportfolio.github.io/services

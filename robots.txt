@@ -23,4 +23,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://iamsafiullah.github.io/portfolio/sitemap-full.xml
+Sitemap: https://safiullahportfolio.github.io/sitemap.xml
